@@ -1,0 +1,12 @@
+# Instagram Scraper
+Basically it scrapes the links of videos that are inside my saved folder of instargram or watch later, whatever u wanna call.
+before it gets to the videos starting from login everything is automated (in progress).
+so it logs u in and by itself it goes to the "saved" folder insde insta and loads the links.
+but to speak in details I think it is better if we give the explanation alongside the code.
+Note: The links are downloadable so basically the whole point of all of this.
+
+Library required is """Botsaurus""" hope i spelt it right. it sounded right tho!
+
+Notice: Be advised that this is only for educational purposes and you are only authorized to perform this on your(whoever u r) personal acount. got it!
+
+CHEERIOS!
