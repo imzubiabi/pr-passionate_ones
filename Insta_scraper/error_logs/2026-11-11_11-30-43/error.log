@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "C:\Users\Work\AppData\Local\Programs\Python\Python312\Lib\site-packages\botasaurus\browser_decorator.py", line 199, in run_task
+    result = func(driver, data)
+             ^^^^^^^^^^^^^^^^^^
+  File "d:\Insta_scraper\It might become a project\expierement_lab.py", line 49, in Login_page
+    page_loading.click(log_in)
+  File "C:\Users\Work\AppData\Local\Programs\Python\Python312\Lib\site-packages\botasaurus_driver\driver.py", line 1009, in click
+    elem = self.wait_for_element(selector, wait)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Work\AppData\Local\Programs\Python\Python312\Lib\site-packages\botasaurus_driver\driver.py", line 1246, in wait_for_element
+    return self._make_element(self._tab.wait_for(selector, timeout=wait))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Work\AppData\Local\Programs\Python\Python312\Lib\site-packages\botasaurus_driver\core\tab.py", line 1312, in wait_for
+    item = self.query_selector(selector)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Work\AppData\Local\Programs\Python\Python312\Lib\site-packages\botasaurus_driver\core\tab.py", line 759, in query_selector
+    node_id = self.send(cdp.dom.query_selector(doc.node_id, selector))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Work\AppData\Local\Programs\Python\Python312\Lib\site-packages\botasaurus_driver\core\connection.py", line 287, in send
+    return self.perform_send(cdp_obj, _is_update, wait_for_response, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Work\AppData\Local\Programs\Python\Python312\Lib\site-packages\botasaurus_driver\core\connection.py", line 308, in perform_send
+    result = parse_response(result, cdp_obj)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Work\AppData\Local\Programs\Python\Python312\Lib\site-packages\botasaurus_driver\core\connection.py", line 50, in parse_response
+    raise ChromeException(response["error"])
+botasaurus_driver.exceptions.ChromeException: DOM Error while querying [code: -32000]

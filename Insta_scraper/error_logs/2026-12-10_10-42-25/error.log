@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Work\AppData\Local\Programs\Python\Python312\Lib\site-packages\botasaurus\browser_decorator.py", line 199, in run_task
+    result = func(driver, data)
+             ^^^^^^^^^^^^^^^^^^
+  File "d:\Insta_scraper\main\expierement_lab.py", line 66, in Login_page
+    scroll_wait = float(input("ENTER THE INTERVAL TIME BETWEEN SCROLLS"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: ''
